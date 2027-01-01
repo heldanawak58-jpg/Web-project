@@ -1,0 +1,209 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 7%;
+    background: #0b1220;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    color: #00e5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+button, .btn {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    background: #00c9e8;
+    color: #07111c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section {
+    min-height: 100vh;
+    padding: 120px 10% 60px;
+    text-align: center;
+}
+
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #101827, #173c55);
+}
+
+.home h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.home span {
+    color: #00e5ff;
+}
+
+.home h3 {
+    margin-bottom: 20px;
+}
+
+.home p {
+    margin-bottom: 25px;
+}
+
+.welcome {
+    color: #00e5ff;
+    letter-spacing: 3px;
+}
+
+section h2 {
+    color: #00e5ff;
+    font-size: 35px;
+    margin-bottom: 45px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+}
+
+.photo {
+    font-size: 100px;
+    background: #1d3448;
+    border-radius: 20px;
+    padding: 35px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: #1b2b40;
+    padding: 35px;
+    border-radius: 15px;
+    width: 250px;
+    font-size: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #23415c;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin: 15px;
+    color: #00e5ff;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+footer {
+    background: #0b1220;
+    padding: 25px;
+    text-align: center;
+}
+.light {
+    background: #f1f5f9;
+    color: #172033;
+}
+
+.light header,
+.light footer {
+    background: #dce7f1;
+}
+
+.light nav a {
+    color: #172033;
+}
+
+.light .card,
+.light .photo {
+    background: #dce7f1;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+}
